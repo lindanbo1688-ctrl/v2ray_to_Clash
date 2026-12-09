@@ -138,7 +138,7 @@ proxy-groups:
     type: url-test
     use:
       - ConfigForge
-    filter: '(?i)^\[(BG|BR|CH|CZ|FI|IE|IN|IT|KR|KZ|RO|RU|SC|SE|TR|UA|UN|ZA)\]'
+    filter: '(?i)^\[(AT|BG|BR|CH|CY|CZ|ES|FI|IL|IT|KR|KZ|PL|RO|RU|SC|SE|TR|UA|UN|ZA)\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
