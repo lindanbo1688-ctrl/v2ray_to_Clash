@@ -195,6 +195,12 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[NL] ️ ShatakVPN 397469'
+  server: "95.155.131.99"
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[NL] ️ ShatakVPN 720619'
   server: "95.155.131.18"
   port: 19999
@@ -430,12 +436,6 @@ proxies:
   type: ss
   cipher: aes-128-gcm
   password: shadowsocks
-- name: '[GB] ️ ShatakVPN 986261'
-  server: "141.98.101.182"
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
 - name: '[UA] ️ ShatakVPN 549277'
   server: "194.38.23.137"
   port: 51348
@@ -484,12 +484,6 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: TyWIy6paiFUX
-- name: '[US] ️ ShatakVPN 914999'
-  server: "38.91.100.81"
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[US] ️ ShatakVPN 517560'
   server: "216.106.176.197"
   port: 19999
@@ -3361,6 +3355,18 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
+- name: '[SC] ️ ShatakVPN 449642'
+  server: "196.196.148.85"
+  port: 443
+  type: vless
+  tls: true
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  servername: 5d0319t.nl7.h1clayd.click
+  host: 5d0319t.nl7.h1clayd.click
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  client-fingerprint: random
 - name: '[RO] ️ ShatakVPN 558648 2'
   server: "172.111.130.8"
   port: 1270
@@ -3417,6 +3423,19 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
+- name: '[BG] ️ ShatakVPN 612083'
+  server: "195.123.226.21"
+  port: 443
+  type: vless
+  tls: true
+  uuid: 6589c320-db68-43cd-a273-b46299bab355
+  servername: gateway.icloud.com
+  host: gateway.icloud.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
+    short-id: 77bb0d07bddbc832
+  client-fingerprint: random
 - name: '[TR] ️ ShatakVPN 359932'
   server: "168.222.66.15"
   port: 11371
@@ -3569,15 +3588,6 @@ proxies:
 - name: '[US] ️ ShatakVPN 410581'
   server: "172.111.38.196"
   port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: '[US] ️ ShatakVPN 174435'
-  server: "216.106.183.18"
-  port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -5110,19 +5120,6 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: '[SG] ️ ShatakVPN 920843'
-  server: "163.128.99.186"
-  port: 443
-  type: vless
-  tls: true
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-  servername: www.apple.com
-  host: www.apple.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
-    short-id: 52cec7b7cc6880ad
-  client-fingerprint: random
 - name: '[US] ️ ShatakVPN 481216'
   server: "158.173.4.208"
   port: 1270
@@ -5651,6 +5648,15 @@ proxies:
   servername: xmfhlpy.com
 - name: '[US] ️ ShatakVPN 349561'
   server: "38.91.107.174"
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: '[US] ️ ShatakVPN 359665'
+  server: "38.128.66.119"
   port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
