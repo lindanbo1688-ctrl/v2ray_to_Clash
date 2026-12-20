@@ -46,7 +46,6 @@ proxy-groups:
       - 🇨🇭 瑞士节点
       - 🇩🇪 德国节点
       - 🇪🇸 西班牙节点
-      - 🇫🇮 芬兰节点
       - 🇫🇷 法国节点
       - 🇬🇧 英国节点
       - 🇮🇹 意大利节点
@@ -153,14 +152,6 @@ proxy-groups:
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
-  - name: 🇫🇮 芬兰节点
-    type: url-test
-    use:
-      - ConfigForge
-    filter: '(?i)^\[FI\]'
-    url: https://cp.cloudflare.com/generate_204
-    interval: 300
-    tolerance: 50
   - name: 🇫🇷 法国节点
     type: url-test
     use:
@@ -237,7 +228,7 @@ proxy-groups:
     type: url-test
     use:
       - ConfigForge
-    filter: '(?i)^\[(AR|AT|AU|BD|BG|BR|CO|CZ|DK|EE|EG|ID|IE|IL|IN|IR|IS|KZ|LT|LU|LV|MD|MY|NO|NP|NZ|PT|RO|RS|RU|SC|SK|TH|TJ|TM|UN|ZA)\]'
+    filter: '(?i)^\[(AR|AT|AU|BD|BG|BR|CO|CZ|DK|EE|EG|FI|HU|ID|IE|IL|IN|IS|KZ|LT|LU|LV|MD|MY|NG|NO|NP|NZ|PE|PT|RO|RS|RU|SC|SK|TH|TJ|TM|UN|ZA)\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
