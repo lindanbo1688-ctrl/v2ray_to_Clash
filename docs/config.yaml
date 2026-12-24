@@ -42,7 +42,6 @@ proxy-groups:
       - 🇺🇸 美国节点
       - 🇦🇪 阿联酋节点
       - 🇦🇹 奥地利节点
-      - 🇦🇺 澳大利亚节点
       - 🇧🇪 比利时节点
       - 🇧🇬 保加利亚节点
       - 🇨🇦 加拿大节点
@@ -124,14 +123,6 @@ proxy-groups:
     use:
       - ConfigForge
     filter: '(?i)^\[AT\]'
-    url: https://cp.cloudflare.com/generate_204
-    interval: 300
-    tolerance: 50
-  - name: 🇦🇺 澳大利亚节点
-    type: url-test
-    use:
-      - ConfigForge
-    filter: '(?i)^\[AU\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
@@ -291,7 +282,7 @@ proxy-groups:
     type: url-test
     use:
       - ConfigForge
-    filter: '(?i)^\[(AL|AR|BD|BR|BY|CL|CO|CZ|DK|FI|GR|HR|HU|ID|IE|IL|IN|IR|IS|KH|LK|LT|LU|LV|MD|MY|NG|NP|NZ|PE|PH|PT|RO|RS|RU|SC|SK|TH|TJ|TM|TR|UN|VN)\]'
+    filter: '(?i)^\[(AR|AU|BD|BR|BY|CL|CO|CZ|DK|FI|GR|HR|HU|ID|IE|IL|IN|IR|IS|KH|LK|LT|LU|LV|MD|MY|NG|NP|NZ|PE|PH|PT|RO|RS|RU|SC|SK|TH|TJ|TM|TR|UN|VN)\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
