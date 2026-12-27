@@ -46,7 +46,6 @@ proxy-groups:
       - 🇩🇪 德国节点
       - 🇫🇷 法国节点
       - 🇬🇧 英国节点
-      - 🇮🇪 爱尔兰节点
       - 🇮🇹 意大利节点
       - 🇰🇷 韩国节点
       - 🇱🇺 卢森堡节点
@@ -150,14 +149,6 @@ proxy-groups:
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
-  - name: 🇮🇪 爱尔兰节点
-    type: url-test
-    use:
-      - ConfigForge
-    filter: '(?i)^\[IE\]'
-    url: https://cp.cloudflare.com/generate_204
-    interval: 300
-    tolerance: 50
   - name: 🇮🇹 意大利节点
     type: url-test
     use:
@@ -210,7 +201,7 @@ proxy-groups:
     type: url-test
     use:
       - ConfigForge
-    filter: '(?i)^\[(AE|AR|AT|AU|BD|BG|BR|CL|CO|CZ|DK|EG|ES|FI|GR|HR|HU|ID|IL|IS|KH|KZ|LT|LV|MD|MX|MY|NG|NO|NP|NZ|PE|PL|PT|RO|RS|RU|SC|SK|TH|TJ|TM|TR|UN|VN|ZA)\]'
+    filter: '(?i)^\[(AE|AR|AT|AU|BD|BG|BR|CL|CO|CZ|DK|EG|ES|FI|GR|HR|HU|ID|IE|IL|IS|KH|KZ|LT|LV|MD|MX|MY|NG|NO|NZ|PE|PH|PL|PT|RO|RS|RU|SC|SK|TH|TJ|TM|TR|UN|VN|ZA)\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
