@@ -952,6 +952,12 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[US] ️ ShatakVPN 553063'
+  server: "23.154.136.236"
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[US] ️ ShatakVPN 260477'
   server: "169.197.141.160"
   port: 19999
@@ -1236,12 +1242,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[US] ️ ShatakVPN 750904'
-  server: "162.251.61.218"
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[US] ️ ShatakVPN 671659'
   server: "207.210.125.45"
   port: 19999
@@ -1336,12 +1336,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[US] ️ ShatakVPN 837550'
   server: "207.210.125.18"
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[US] ️ ShatakVPN 138158'
-  server: "162.251.61.205"
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -1621,6 +1615,12 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[US] ️ ShatakVPN 378441'
   server: "162.211.121.69"
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[US] ️ ShatakVPN 429740'
+  server: "162.211.121.68"
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -2296,6 +2296,12 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
+- name: '[GB] ️ ShatakVPN 721255'
+  server: "82.38.31.218"
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: '[GB] ️ ShatakVPN 852451'
   server: "82.38.31.205"
   port: 8080
@@ -2682,12 +2688,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[US] ️ ShatakVPN 321822'
-  server: "169.197.141.157"
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[US] ️ ShatakVPN 978871'
   server: "169.197.141.169"
   port: 19999
@@ -2720,6 +2720,12 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[US] ️ ShatakVPN 246191'
   server: "169.197.141.238"
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[US] ️ ShatakVPN 473351'
+  server: "169.197.141.241"
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -2852,6 +2858,12 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[US] ️ ShatakVPN 142325'
   server: "216.106.177.118"
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[US] ️ ShatakVPN 718554'
+  server: "216.106.183.189"
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -3074,12 +3086,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[US] ️ ShatakVPN 642278'
   server: "169.197.141.150"
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[US] ️ ShatakVPN 642636'
-  server: "169.197.141.214"
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -3925,6 +3931,15 @@ proxies:
   servername: xmfhlpy.com
 - name: '[KZ] ️ ShatakVPN 944855'
   server: "136.176.125.6"
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: '[DE] ️ ShatakVPN 130731'
+  server: "64.204.147.240"
   port: 11371
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -5049,19 +5064,6 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: '[DE] ️ ShatakVPN 415420'
-  server: "49.13.138.183"
-  port: 443
-  type: vless
-  tls: true
-  uuid: 1e475b26-16d7-4436-85b2-de3c2da4f35e
-  servername: static.65.198.233.167.clients.your-server.de
-  alpn:
-  - h2
-  - http/1.1
-  host: static.65.198.233.167.clients.your-server.de
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
 - name: '[GB] ️ ShatakVPN 678144'
   server: "87.82.61.98"
   port: 1270
@@ -5071,19 +5073,6 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: '[DE] ️ ShatakVPN 452012'
-  server: "45.129.242.56"
-  port: 443
-  type: vless
-  tls: true
-  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
-  servername: www.cloudflare.com
-  host: www.cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
-    short-id: abcdef
-  client-fingerprint: random
 - name: '[GB] ️ ShatakVPN 448353'
   server: "87.82.61.60"
   port: 11371
@@ -5261,6 +5250,19 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
+- name: '[DE] ️ ShatakVPN 432551'
+  server: "109.176.202.7"
+  port: 443
+  type: vless
+  tls: true
+  uuid: 7f116341-0109-4266-875b-828176e74040
+  servername: id-nl-01.mintrocket.org
+  host: id-nl-01.mintrocket.org
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: XU7da9vkBex4TUPo1d-ctFY_N6zouBiCRnbnUK82i3Q
+    short-id: fee1f986a72444db
+  client-fingerprint: random
 - name: '[FI] ️ ShatakVPN 334126'
   server: "77.83.247.149"
   port: 443
@@ -5285,6 +5287,14 @@ proxies:
   grpc-opts:
     grpc-mode: gun
     grpc-service-name: grpc
+- name: '[GB] ️ ShatakVPN 637090'
+  server: "51.38.71.147"
+  port: 2053
+  type: vmess
+  uuid: 72f2cbe4-2874-45b7-b6aa-b93077c10c72
+  alterId: 0
+  cipher: auto
+  tls: true
 - name: '[ES] ️ ShatakVPN 834256'
   server: "80.174.120.17"
   port: 1270
@@ -7097,6 +7107,15 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
+- name: '[US] ️ ShatakVPN 487032'
+  server: "140.150.199.34"
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
 - name: '[US] ️ ShatakVPN 190138'
   server: "23.191.200.206"
   port: 443
@@ -7443,19 +7462,6 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: '[US] ️ ShatakVPN 830833'
-  server: "62.146.230.40"
-  port: 443
-  type: vless
-  tls: true
-  uuid: e36f1245-150f-41bb-a3ec-01c662c98994
-  servername: www.ubuntu.com
-  host: www.ubuntu.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: XZVFWDs8_LVsmAsqRQxosqasifEKa7ckuc_7V6r9kkU
-    short-id: 3da6a1221cab7b2f
-  client-fingerprint: random
 - name: '[US] ️ ShatakVPN 584839'
   server: "185.116.172.6"
   port: 11371
@@ -8614,20 +8620,6 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: '[BR] ️ ShatakVPN 314779'
-  server: "151.243.137.69"
-  port: 443
-  type: vless
-  tls: true
-  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
-  servername: www.ubuntu.com
-  host: www.ubuntu.com
-  path: /
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
-    short-id: 6e2db02bd362b772
-  client-fingerprint: random
 - name: '[ZA] ️ ShatakVPN 205622'
   server: "217.217.207.15"
   port: 11371
@@ -8719,19 +8711,6 @@ proxies:
   reality-opts:
     public-key: ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE
     short-id: d81829213f791f06
-  client-fingerprint: random
-- name: '[RO] ️ ShatakVPN 856427'
-  server: "46.28.67.55"
-  port: 443
-  type: vless
-  tls: true
-  uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
-  servername: www.cloudflare.com
-  host: www.cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU
-    short-id: d06d78e974491b6e
   client-fingerprint: random
 - name: '[LV] ️ ShatakVPN 261086'
   server: "195.123.213.218"
@@ -9324,6 +9303,7 @@ proxy-groups:
   - '[RS] ️ ShatakVPN 931962'
   - '[KZ] ️ ShatakVPN 944855'
   - '[NL] ️ ShatakVPN 187496'
+  - '[DE] ️ ShatakVPN 130731'
   - '[FR] ️ ShatakVPN 392676'
   - '[EE] ️ ShatakVPN 377176'
   - '[FR] ️ ShatakVPN 740517'
@@ -9506,11 +9486,9 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 773723'
   - '[FR] ️ ShatakVPN 639859'
   - '[GB] ️ ShatakVPN 470856'
-  - '[DE] ️ ShatakVPN 415420'
   - '[CH] ️ ShatakVPN 478304'
   - '[FR] ️ ShatakVPN 489431'
   - '[GB] ️ ShatakVPN 678144'
-  - '[DE] ️ ShatakVPN 452012'
   - '[GB] ️ ShatakVPN 448353'
   - '[GB] ️ ShatakVPN 121537'
   - '[FR] ️ ShatakVPN 938191'
@@ -9541,9 +9519,11 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 515132'
   - '[DK] ️ ShatakVPN 448595'
   - '[SK] ️ ShatakVPN 968693'
+  - '[DE] ️ ShatakVPN 432551'
   - '[FI] ️ ShatakVPN 334126'
   - '[AT] ️ ShatakVPN 491785'
   - '[PL] ️ ShatakVPN 259163'
+  - '[GB] ️ ShatakVPN 637090'
   - '[NL] ️ ShatakVPN 137353'
   - '[SK] ️ ShatakVPN 138904'
   - '[DE] ️ ShatakVPN 844220'
@@ -9662,6 +9642,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 838654'
   - '[US] ️ ShatakVPN 521219'
   - '[US] ️ ShatakVPN 260356'
+  - '[US] ️ ShatakVPN 553063'
   - '[US] ️ ShatakVPN 260477'
   - '[US] ️ ShatakVPN 254949'
   - '[US] ️ ShatakVPN 894568'
@@ -9752,7 +9733,6 @@ proxy-groups:
   - '[IR] ️ ShatakVPN 987351'
   - '[US] ️ ShatakVPN 564843'
   - '[US] ️ ShatakVPN 403094'
-  - '[US] ️ ShatakVPN 750904'
   - '[US] ️ ShatakVPN 492145'
   - '[CA] ️ ShatakVPN 157098'
   - '[US] ️ ShatakVPN 671659'
@@ -9783,7 +9763,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 170745'
   - '[US] ️ ShatakVPN 837550'
   - '[CA] ️ ShatakVPN 315423'
-  - '[US] ️ ShatakVPN 138158'
   - '[US] ️ ShatakVPN 213569'
   - '[US] ️ ShatakVPN 276868'
   - '[US] ️ ShatakVPN 421308'
@@ -9897,6 +9876,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 229907'
   - '[US] ️ ShatakVPN 618851'
   - '[US] ️ ShatakVPN 180601'
+  - '[US] ️ ShatakVPN 487032'
   - '[US] ️ ShatakVPN 339992'
   - '[US] ️ ShatakVPN 190138'
   - '[US] ️ ShatakVPN 417012'
@@ -9909,6 +9889,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 667886'
   - '[US] ️ ShatakVPN 378441'
   - '[US] ️ ShatakVPN 654471'
+  - '[US] ️ ShatakVPN 429740'
   - '[US] ️ ShatakVPN 303623'
   - '[US] ️ ShatakVPN 761408'
   - '[US] ️ ShatakVPN 212787'
@@ -9963,7 +9944,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 619862'
   - '[US] ️ ShatakVPN 217349'
   - '[US] ️ ShatakVPN 377336'
-  - '[US] ️ ShatakVPN 830833'
   - '[US] ️ ShatakVPN 584839'
   - '[US] ️ ShatakVPN 940272'
   - '[US] ️ ShatakVPN 735891'
@@ -10142,7 +10122,6 @@ proxy-groups:
   - '[JP] ️ ShatakVPN 660924'
   - '[ZA] ️ ShatakVPN 305717'
   - '[ZA] ️ ShatakVPN 378214'
-  - '[BR] ️ ShatakVPN 314779'
   - '[ZA] ️ ShatakVPN 205622'
   - '[CL] ️ ShatakVPN 330768'
   - '[CL] ️ ShatakVPN 997040'
@@ -10172,6 +10151,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 131450'
   - '[GB] ️ ShatakVPN 150400'
   - '[GB] ️ ShatakVPN 680608'
+  - '[GB] ️ ShatakVPN 721255'
   - '[GB] ️ ShatakVPN 852451'
   - '[GB] ️ ShatakVPN 391234'
   - '[FR] ️ ShatakVPN 419914'
@@ -10237,13 +10217,13 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 143163'
   - '[FR] ️ ShatakVPN 863690'
   - '[US] ️ ShatakVPN 647581'
-  - '[US] ️ ShatakVPN 321822'
   - '[US] ️ ShatakVPN 978871'
   - '[US] ️ ShatakVPN 676039'
   - '[US] ️ ShatakVPN 175409'
   - '[US] ️ ShatakVPN 181399'
   - '[US] ️ ShatakVPN 596693'
   - '[US] ️ ShatakVPN 246191'
+  - '[US] ️ ShatakVPN 473351'
   - '[US] ️ ShatakVPN 226397'
   - '[US] ️ ShatakVPN 520506'
   - '[US] ️ ShatakVPN 149277'
@@ -10266,6 +10246,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 942521'
   - '[GB] ️ ShatakVPN 865231'
   - '[US] ️ ShatakVPN 142325'
+  - '[US] ️ ShatakVPN 718554'
   - '[CH] ️ ShatakVPN 429041'
   - '[US] ️ ShatakVPN 451679'
   - '[US] ️ ShatakVPN 366616'
@@ -10303,7 +10284,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 114479'
   - '[US] ️ ShatakVPN 522955'
   - '[US] ️ ShatakVPN 642278'
-  - '[US] ️ ShatakVPN 642636'
   - '[US] ️ ShatakVPN 973987'
   - '[US] ️ ShatakVPN 801382'
   - '[US] ️ ShatakVPN 956861'
@@ -10383,7 +10363,6 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 138931'
   - '[CH] ️ ShatakVPN 119915'
   - '[BR] ️ ShatakVPN 975397'
-  - '[RO] ️ ShatakVPN 856427'
   - '[LV] ️ ShatakVPN 261086'
   - '[SE] ️ ShatakVPN 265083'
   - '[SE] ️ ShatakVPN 954304'
@@ -10494,6 +10473,7 @@ proxy-groups:
   - '[RS] ️ ShatakVPN 931962'
   - '[KZ] ️ ShatakVPN 944855'
   - '[NL] ️ ShatakVPN 187496'
+  - '[DE] ️ ShatakVPN 130731'
   - '[FR] ️ ShatakVPN 392676'
   - '[EE] ️ ShatakVPN 377176'
   - '[FR] ️ ShatakVPN 740517'
@@ -10676,11 +10656,9 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 773723'
   - '[FR] ️ ShatakVPN 639859'
   - '[GB] ️ ShatakVPN 470856'
-  - '[DE] ️ ShatakVPN 415420'
   - '[CH] ️ ShatakVPN 478304'
   - '[FR] ️ ShatakVPN 489431'
   - '[GB] ️ ShatakVPN 678144'
-  - '[DE] ️ ShatakVPN 452012'
   - '[GB] ️ ShatakVPN 448353'
   - '[GB] ️ ShatakVPN 121537'
   - '[FR] ️ ShatakVPN 938191'
@@ -10711,9 +10689,11 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 515132'
   - '[DK] ️ ShatakVPN 448595'
   - '[SK] ️ ShatakVPN 968693'
+  - '[DE] ️ ShatakVPN 432551'
   - '[FI] ️ ShatakVPN 334126'
   - '[AT] ️ ShatakVPN 491785'
   - '[PL] ️ ShatakVPN 259163'
+  - '[GB] ️ ShatakVPN 637090'
   - '[NL] ️ ShatakVPN 137353'
   - '[SK] ️ ShatakVPN 138904'
   - '[DE] ️ ShatakVPN 844220'
@@ -10832,6 +10812,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 838654'
   - '[US] ️ ShatakVPN 521219'
   - '[US] ️ ShatakVPN 260356'
+  - '[US] ️ ShatakVPN 553063'
   - '[US] ️ ShatakVPN 260477'
   - '[US] ️ ShatakVPN 254949'
   - '[US] ️ ShatakVPN 894568'
@@ -10922,7 +10903,6 @@ proxy-groups:
   - '[IR] ️ ShatakVPN 987351'
   - '[US] ️ ShatakVPN 564843'
   - '[US] ️ ShatakVPN 403094'
-  - '[US] ️ ShatakVPN 750904'
   - '[US] ️ ShatakVPN 492145'
   - '[CA] ️ ShatakVPN 157098'
   - '[US] ️ ShatakVPN 671659'
@@ -10953,7 +10933,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 170745'
   - '[US] ️ ShatakVPN 837550'
   - '[CA] ️ ShatakVPN 315423'
-  - '[US] ️ ShatakVPN 138158'
   - '[US] ️ ShatakVPN 213569'
   - '[US] ️ ShatakVPN 276868'
   - '[US] ️ ShatakVPN 421308'
@@ -11067,6 +11046,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 229907'
   - '[US] ️ ShatakVPN 618851'
   - '[US] ️ ShatakVPN 180601'
+  - '[US] ️ ShatakVPN 487032'
   - '[US] ️ ShatakVPN 339992'
   - '[US] ️ ShatakVPN 190138'
   - '[US] ️ ShatakVPN 417012'
@@ -11079,6 +11059,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 667886'
   - '[US] ️ ShatakVPN 378441'
   - '[US] ️ ShatakVPN 654471'
+  - '[US] ️ ShatakVPN 429740'
   - '[US] ️ ShatakVPN 303623'
   - '[US] ️ ShatakVPN 761408'
   - '[US] ️ ShatakVPN 212787'
@@ -11133,7 +11114,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 619862'
   - '[US] ️ ShatakVPN 217349'
   - '[US] ️ ShatakVPN 377336'
-  - '[US] ️ ShatakVPN 830833'
   - '[US] ️ ShatakVPN 584839'
   - '[US] ️ ShatakVPN 940272'
   - '[US] ️ ShatakVPN 735891'
@@ -11312,7 +11292,6 @@ proxy-groups:
   - '[JP] ️ ShatakVPN 660924'
   - '[ZA] ️ ShatakVPN 305717'
   - '[ZA] ️ ShatakVPN 378214'
-  - '[BR] ️ ShatakVPN 314779'
   - '[ZA] ️ ShatakVPN 205622'
   - '[CL] ️ ShatakVPN 330768'
   - '[CL] ️ ShatakVPN 997040'
@@ -11342,6 +11321,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 131450'
   - '[GB] ️ ShatakVPN 150400'
   - '[GB] ️ ShatakVPN 680608'
+  - '[GB] ️ ShatakVPN 721255'
   - '[GB] ️ ShatakVPN 852451'
   - '[GB] ️ ShatakVPN 391234'
   - '[FR] ️ ShatakVPN 419914'
@@ -11407,13 +11387,13 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 143163'
   - '[FR] ️ ShatakVPN 863690'
   - '[US] ️ ShatakVPN 647581'
-  - '[US] ️ ShatakVPN 321822'
   - '[US] ️ ShatakVPN 978871'
   - '[US] ️ ShatakVPN 676039'
   - '[US] ️ ShatakVPN 175409'
   - '[US] ️ ShatakVPN 181399'
   - '[US] ️ ShatakVPN 596693'
   - '[US] ️ ShatakVPN 246191'
+  - '[US] ️ ShatakVPN 473351'
   - '[US] ️ ShatakVPN 226397'
   - '[US] ️ ShatakVPN 520506'
   - '[US] ️ ShatakVPN 149277'
@@ -11436,6 +11416,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 942521'
   - '[GB] ️ ShatakVPN 865231'
   - '[US] ️ ShatakVPN 142325'
+  - '[US] ️ ShatakVPN 718554'
   - '[CH] ️ ShatakVPN 429041'
   - '[US] ️ ShatakVPN 451679'
   - '[US] ️ ShatakVPN 366616'
@@ -11473,7 +11454,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 114479'
   - '[US] ️ ShatakVPN 522955'
   - '[US] ️ ShatakVPN 642278'
-  - '[US] ️ ShatakVPN 642636'
   - '[US] ️ ShatakVPN 973987'
   - '[US] ️ ShatakVPN 801382'
   - '[US] ️ ShatakVPN 956861'
@@ -11553,7 +11533,6 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 138931'
   - '[CH] ️ ShatakVPN 119915'
   - '[BR] ️ ShatakVPN 975397'
-  - '[RO] ️ ShatakVPN 856427'
   - '[LV] ️ ShatakVPN 261086'
   - '[SE] ️ ShatakVPN 265083'
   - '[SE] ️ ShatakVPN 954304'
@@ -11665,6 +11644,7 @@ proxy-groups:
   - '[RS] ️ ShatakVPN 931962'
   - '[KZ] ️ ShatakVPN 944855'
   - '[NL] ️ ShatakVPN 187496'
+  - '[DE] ️ ShatakVPN 130731'
   - '[FR] ️ ShatakVPN 392676'
   - '[EE] ️ ShatakVPN 377176'
   - '[FR] ️ ShatakVPN 740517'
@@ -11847,11 +11827,9 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 773723'
   - '[FR] ️ ShatakVPN 639859'
   - '[GB] ️ ShatakVPN 470856'
-  - '[DE] ️ ShatakVPN 415420'
   - '[CH] ️ ShatakVPN 478304'
   - '[FR] ️ ShatakVPN 489431'
   - '[GB] ️ ShatakVPN 678144'
-  - '[DE] ️ ShatakVPN 452012'
   - '[GB] ️ ShatakVPN 448353'
   - '[GB] ️ ShatakVPN 121537'
   - '[FR] ️ ShatakVPN 938191'
@@ -11882,9 +11860,11 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 515132'
   - '[DK] ️ ShatakVPN 448595'
   - '[SK] ️ ShatakVPN 968693'
+  - '[DE] ️ ShatakVPN 432551'
   - '[FI] ️ ShatakVPN 334126'
   - '[AT] ️ ShatakVPN 491785'
   - '[PL] ️ ShatakVPN 259163'
+  - '[GB] ️ ShatakVPN 637090'
   - '[NL] ️ ShatakVPN 137353'
   - '[SK] ️ ShatakVPN 138904'
   - '[DE] ️ ShatakVPN 844220'
@@ -12003,6 +11983,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 838654'
   - '[US] ️ ShatakVPN 521219'
   - '[US] ️ ShatakVPN 260356'
+  - '[US] ️ ShatakVPN 553063'
   - '[US] ️ ShatakVPN 260477'
   - '[US] ️ ShatakVPN 254949'
   - '[US] ️ ShatakVPN 894568'
@@ -12093,7 +12074,6 @@ proxy-groups:
   - '[IR] ️ ShatakVPN 987351'
   - '[US] ️ ShatakVPN 564843'
   - '[US] ️ ShatakVPN 403094'
-  - '[US] ️ ShatakVPN 750904'
   - '[US] ️ ShatakVPN 492145'
   - '[CA] ️ ShatakVPN 157098'
   - '[US] ️ ShatakVPN 671659'
@@ -12124,7 +12104,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 170745'
   - '[US] ️ ShatakVPN 837550'
   - '[CA] ️ ShatakVPN 315423'
-  - '[US] ️ ShatakVPN 138158'
   - '[US] ️ ShatakVPN 213569'
   - '[US] ️ ShatakVPN 276868'
   - '[US] ️ ShatakVPN 421308'
@@ -12238,6 +12217,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 229907'
   - '[US] ️ ShatakVPN 618851'
   - '[US] ️ ShatakVPN 180601'
+  - '[US] ️ ShatakVPN 487032'
   - '[US] ️ ShatakVPN 339992'
   - '[US] ️ ShatakVPN 190138'
   - '[US] ️ ShatakVPN 417012'
@@ -12250,6 +12230,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 667886'
   - '[US] ️ ShatakVPN 378441'
   - '[US] ️ ShatakVPN 654471'
+  - '[US] ️ ShatakVPN 429740'
   - '[US] ️ ShatakVPN 303623'
   - '[US] ️ ShatakVPN 761408'
   - '[US] ️ ShatakVPN 212787'
@@ -12304,7 +12285,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 619862'
   - '[US] ️ ShatakVPN 217349'
   - '[US] ️ ShatakVPN 377336'
-  - '[US] ️ ShatakVPN 830833'
   - '[US] ️ ShatakVPN 584839'
   - '[US] ️ ShatakVPN 940272'
   - '[US] ️ ShatakVPN 735891'
@@ -12483,7 +12463,6 @@ proxy-groups:
   - '[JP] ️ ShatakVPN 660924'
   - '[ZA] ️ ShatakVPN 305717'
   - '[ZA] ️ ShatakVPN 378214'
-  - '[BR] ️ ShatakVPN 314779'
   - '[ZA] ️ ShatakVPN 205622'
   - '[CL] ️ ShatakVPN 330768'
   - '[CL] ️ ShatakVPN 997040'
@@ -12513,6 +12492,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 131450'
   - '[GB] ️ ShatakVPN 150400'
   - '[GB] ️ ShatakVPN 680608'
+  - '[GB] ️ ShatakVPN 721255'
   - '[GB] ️ ShatakVPN 852451'
   - '[GB] ️ ShatakVPN 391234'
   - '[FR] ️ ShatakVPN 419914'
@@ -12578,13 +12558,13 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 143163'
   - '[FR] ️ ShatakVPN 863690'
   - '[US] ️ ShatakVPN 647581'
-  - '[US] ️ ShatakVPN 321822'
   - '[US] ️ ShatakVPN 978871'
   - '[US] ️ ShatakVPN 676039'
   - '[US] ️ ShatakVPN 175409'
   - '[US] ️ ShatakVPN 181399'
   - '[US] ️ ShatakVPN 596693'
   - '[US] ️ ShatakVPN 246191'
+  - '[US] ️ ShatakVPN 473351'
   - '[US] ️ ShatakVPN 226397'
   - '[US] ️ ShatakVPN 520506'
   - '[US] ️ ShatakVPN 149277'
@@ -12607,6 +12587,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 942521'
   - '[GB] ️ ShatakVPN 865231'
   - '[US] ️ ShatakVPN 142325'
+  - '[US] ️ ShatakVPN 718554'
   - '[CH] ️ ShatakVPN 429041'
   - '[US] ️ ShatakVPN 451679'
   - '[US] ️ ShatakVPN 366616'
@@ -12644,7 +12625,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 114479'
   - '[US] ️ ShatakVPN 522955'
   - '[US] ️ ShatakVPN 642278'
-  - '[US] ️ ShatakVPN 642636'
   - '[US] ️ ShatakVPN 973987'
   - '[US] ️ ShatakVPN 801382'
   - '[US] ️ ShatakVPN 956861'
@@ -12724,7 +12704,6 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 138931'
   - '[CH] ️ ShatakVPN 119915'
   - '[BR] ️ ShatakVPN 975397'
-  - '[RO] ️ ShatakVPN 856427'
   - '[LV] ️ ShatakVPN 261086'
   - '[SE] ️ ShatakVPN 265083'
   - '[SE] ️ ShatakVPN 954304'
@@ -12848,6 +12827,7 @@ proxy-groups:
   - '[RS] ️ ShatakVPN 931962'
   - '[KZ] ️ ShatakVPN 944855'
   - '[NL] ️ ShatakVPN 187496'
+  - '[DE] ️ ShatakVPN 130731'
   - '[FR] ️ ShatakVPN 392676'
   - '[EE] ️ ShatakVPN 377176'
   - '[FR] ️ ShatakVPN 740517'
@@ -13030,11 +13010,9 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 773723'
   - '[FR] ️ ShatakVPN 639859'
   - '[GB] ️ ShatakVPN 470856'
-  - '[DE] ️ ShatakVPN 415420'
   - '[CH] ️ ShatakVPN 478304'
   - '[FR] ️ ShatakVPN 489431'
   - '[GB] ️ ShatakVPN 678144'
-  - '[DE] ️ ShatakVPN 452012'
   - '[GB] ️ ShatakVPN 448353'
   - '[GB] ️ ShatakVPN 121537'
   - '[FR] ️ ShatakVPN 938191'
@@ -13065,9 +13043,11 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 515132'
   - '[DK] ️ ShatakVPN 448595'
   - '[SK] ️ ShatakVPN 968693'
+  - '[DE] ️ ShatakVPN 432551'
   - '[FI] ️ ShatakVPN 334126'
   - '[AT] ️ ShatakVPN 491785'
   - '[PL] ️ ShatakVPN 259163'
+  - '[GB] ️ ShatakVPN 637090'
   - '[NL] ️ ShatakVPN 137353'
   - '[SK] ️ ShatakVPN 138904'
   - '[DE] ️ ShatakVPN 844220'
@@ -13186,6 +13166,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 838654'
   - '[US] ️ ShatakVPN 521219'
   - '[US] ️ ShatakVPN 260356'
+  - '[US] ️ ShatakVPN 553063'
   - '[US] ️ ShatakVPN 260477'
   - '[US] ️ ShatakVPN 254949'
   - '[US] ️ ShatakVPN 894568'
@@ -13276,7 +13257,6 @@ proxy-groups:
   - '[IR] ️ ShatakVPN 987351'
   - '[US] ️ ShatakVPN 564843'
   - '[US] ️ ShatakVPN 403094'
-  - '[US] ️ ShatakVPN 750904'
   - '[US] ️ ShatakVPN 492145'
   - '[CA] ️ ShatakVPN 157098'
   - '[US] ️ ShatakVPN 671659'
@@ -13307,7 +13287,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 170745'
   - '[US] ️ ShatakVPN 837550'
   - '[CA] ️ ShatakVPN 315423'
-  - '[US] ️ ShatakVPN 138158'
   - '[US] ️ ShatakVPN 213569'
   - '[US] ️ ShatakVPN 276868'
   - '[US] ️ ShatakVPN 421308'
@@ -13421,6 +13400,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 229907'
   - '[US] ️ ShatakVPN 618851'
   - '[US] ️ ShatakVPN 180601'
+  - '[US] ️ ShatakVPN 487032'
   - '[US] ️ ShatakVPN 339992'
   - '[US] ️ ShatakVPN 190138'
   - '[US] ️ ShatakVPN 417012'
@@ -13433,6 +13413,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 667886'
   - '[US] ️ ShatakVPN 378441'
   - '[US] ️ ShatakVPN 654471'
+  - '[US] ️ ShatakVPN 429740'
   - '[US] ️ ShatakVPN 303623'
   - '[US] ️ ShatakVPN 761408'
   - '[US] ️ ShatakVPN 212787'
@@ -13487,7 +13468,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 619862'
   - '[US] ️ ShatakVPN 217349'
   - '[US] ️ ShatakVPN 377336'
-  - '[US] ️ ShatakVPN 830833'
   - '[US] ️ ShatakVPN 584839'
   - '[US] ️ ShatakVPN 940272'
   - '[US] ️ ShatakVPN 735891'
@@ -13666,7 +13646,6 @@ proxy-groups:
   - '[JP] ️ ShatakVPN 660924'
   - '[ZA] ️ ShatakVPN 305717'
   - '[ZA] ️ ShatakVPN 378214'
-  - '[BR] ️ ShatakVPN 314779'
   - '[ZA] ️ ShatakVPN 205622'
   - '[CL] ️ ShatakVPN 330768'
   - '[CL] ️ ShatakVPN 997040'
@@ -13696,6 +13675,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 131450'
   - '[GB] ️ ShatakVPN 150400'
   - '[GB] ️ ShatakVPN 680608'
+  - '[GB] ️ ShatakVPN 721255'
   - '[GB] ️ ShatakVPN 852451'
   - '[GB] ️ ShatakVPN 391234'
   - '[FR] ️ ShatakVPN 419914'
@@ -13761,13 +13741,13 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 143163'
   - '[FR] ️ ShatakVPN 863690'
   - '[US] ️ ShatakVPN 647581'
-  - '[US] ️ ShatakVPN 321822'
   - '[US] ️ ShatakVPN 978871'
   - '[US] ️ ShatakVPN 676039'
   - '[US] ️ ShatakVPN 175409'
   - '[US] ️ ShatakVPN 181399'
   - '[US] ️ ShatakVPN 596693'
   - '[US] ️ ShatakVPN 246191'
+  - '[US] ️ ShatakVPN 473351'
   - '[US] ️ ShatakVPN 226397'
   - '[US] ️ ShatakVPN 520506'
   - '[US] ️ ShatakVPN 149277'
@@ -13790,6 +13770,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 942521'
   - '[GB] ️ ShatakVPN 865231'
   - '[US] ️ ShatakVPN 142325'
+  - '[US] ️ ShatakVPN 718554'
   - '[CH] ️ ShatakVPN 429041'
   - '[US] ️ ShatakVPN 451679'
   - '[US] ️ ShatakVPN 366616'
@@ -13827,7 +13808,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 114479'
   - '[US] ️ ShatakVPN 522955'
   - '[US] ️ ShatakVPN 642278'
-  - '[US] ️ ShatakVPN 642636'
   - '[US] ️ ShatakVPN 973987'
   - '[US] ️ ShatakVPN 801382'
   - '[US] ️ ShatakVPN 956861'
@@ -13907,7 +13887,6 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 138931'
   - '[CH] ️ ShatakVPN 119915'
   - '[BR] ️ ShatakVPN 975397'
-  - '[RO] ️ ShatakVPN 856427'
   - '[LV] ️ ShatakVPN 261086'
   - '[SE] ️ ShatakVPN 265083'
   - '[SE] ️ ShatakVPN 954304'
@@ -14023,6 +14002,7 @@ proxy-groups:
   - '[RS] ️ ShatakVPN 931962'
   - '[KZ] ️ ShatakVPN 944855'
   - '[NL] ️ ShatakVPN 187496'
+  - '[DE] ️ ShatakVPN 130731'
   - '[FR] ️ ShatakVPN 392676'
   - '[EE] ️ ShatakVPN 377176'
   - '[FR] ️ ShatakVPN 740517'
@@ -14205,11 +14185,9 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 773723'
   - '[FR] ️ ShatakVPN 639859'
   - '[GB] ️ ShatakVPN 470856'
-  - '[DE] ️ ShatakVPN 415420'
   - '[CH] ️ ShatakVPN 478304'
   - '[FR] ️ ShatakVPN 489431'
   - '[GB] ️ ShatakVPN 678144'
-  - '[DE] ️ ShatakVPN 452012'
   - '[GB] ️ ShatakVPN 448353'
   - '[GB] ️ ShatakVPN 121537'
   - '[FR] ️ ShatakVPN 938191'
@@ -14240,9 +14218,11 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 515132'
   - '[DK] ️ ShatakVPN 448595'
   - '[SK] ️ ShatakVPN 968693'
+  - '[DE] ️ ShatakVPN 432551'
   - '[FI] ️ ShatakVPN 334126'
   - '[AT] ️ ShatakVPN 491785'
   - '[PL] ️ ShatakVPN 259163'
+  - '[GB] ️ ShatakVPN 637090'
   - '[NL] ️ ShatakVPN 137353'
   - '[SK] ️ ShatakVPN 138904'
   - '[DE] ️ ShatakVPN 844220'
@@ -14361,6 +14341,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 838654'
   - '[US] ️ ShatakVPN 521219'
   - '[US] ️ ShatakVPN 260356'
+  - '[US] ️ ShatakVPN 553063'
   - '[US] ️ ShatakVPN 260477'
   - '[US] ️ ShatakVPN 254949'
   - '[US] ️ ShatakVPN 894568'
@@ -14451,7 +14432,6 @@ proxy-groups:
   - '[IR] ️ ShatakVPN 987351'
   - '[US] ️ ShatakVPN 564843'
   - '[US] ️ ShatakVPN 403094'
-  - '[US] ️ ShatakVPN 750904'
   - '[US] ️ ShatakVPN 492145'
   - '[CA] ️ ShatakVPN 157098'
   - '[US] ️ ShatakVPN 671659'
@@ -14482,7 +14462,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 170745'
   - '[US] ️ ShatakVPN 837550'
   - '[CA] ️ ShatakVPN 315423'
-  - '[US] ️ ShatakVPN 138158'
   - '[US] ️ ShatakVPN 213569'
   - '[US] ️ ShatakVPN 276868'
   - '[US] ️ ShatakVPN 421308'
@@ -14596,6 +14575,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 229907'
   - '[US] ️ ShatakVPN 618851'
   - '[US] ️ ShatakVPN 180601'
+  - '[US] ️ ShatakVPN 487032'
   - '[US] ️ ShatakVPN 339992'
   - '[US] ️ ShatakVPN 190138'
   - '[US] ️ ShatakVPN 417012'
@@ -14608,6 +14588,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 667886'
   - '[US] ️ ShatakVPN 378441'
   - '[US] ️ ShatakVPN 654471'
+  - '[US] ️ ShatakVPN 429740'
   - '[US] ️ ShatakVPN 303623'
   - '[US] ️ ShatakVPN 761408'
   - '[US] ️ ShatakVPN 212787'
@@ -14662,7 +14643,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 619862'
   - '[US] ️ ShatakVPN 217349'
   - '[US] ️ ShatakVPN 377336'
-  - '[US] ️ ShatakVPN 830833'
   - '[US] ️ ShatakVPN 584839'
   - '[US] ️ ShatakVPN 940272'
   - '[US] ️ ShatakVPN 735891'
@@ -14841,7 +14821,6 @@ proxy-groups:
   - '[JP] ️ ShatakVPN 660924'
   - '[ZA] ️ ShatakVPN 305717'
   - '[ZA] ️ ShatakVPN 378214'
-  - '[BR] ️ ShatakVPN 314779'
   - '[ZA] ️ ShatakVPN 205622'
   - '[CL] ️ ShatakVPN 330768'
   - '[CL] ️ ShatakVPN 997040'
@@ -14871,6 +14850,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 131450'
   - '[GB] ️ ShatakVPN 150400'
   - '[GB] ️ ShatakVPN 680608'
+  - '[GB] ️ ShatakVPN 721255'
   - '[GB] ️ ShatakVPN 852451'
   - '[GB] ️ ShatakVPN 391234'
   - '[FR] ️ ShatakVPN 419914'
@@ -14936,13 +14916,13 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 143163'
   - '[FR] ️ ShatakVPN 863690'
   - '[US] ️ ShatakVPN 647581'
-  - '[US] ️ ShatakVPN 321822'
   - '[US] ️ ShatakVPN 978871'
   - '[US] ️ ShatakVPN 676039'
   - '[US] ️ ShatakVPN 175409'
   - '[US] ️ ShatakVPN 181399'
   - '[US] ️ ShatakVPN 596693'
   - '[US] ️ ShatakVPN 246191'
+  - '[US] ️ ShatakVPN 473351'
   - '[US] ️ ShatakVPN 226397'
   - '[US] ️ ShatakVPN 520506'
   - '[US] ️ ShatakVPN 149277'
@@ -14965,6 +14945,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 942521'
   - '[GB] ️ ShatakVPN 865231'
   - '[US] ️ ShatakVPN 142325'
+  - '[US] ️ ShatakVPN 718554'
   - '[CH] ️ ShatakVPN 429041'
   - '[US] ️ ShatakVPN 451679'
   - '[US] ️ ShatakVPN 366616'
@@ -15002,7 +14983,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 114479'
   - '[US] ️ ShatakVPN 522955'
   - '[US] ️ ShatakVPN 642278'
-  - '[US] ️ ShatakVPN 642636'
   - '[US] ️ ShatakVPN 973987'
   - '[US] ️ ShatakVPN 801382'
   - '[US] ️ ShatakVPN 956861'
@@ -15082,7 +15062,6 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 138931'
   - '[CH] ️ ShatakVPN 119915'
   - '[BR] ️ ShatakVPN 975397'
-  - '[RO] ️ ShatakVPN 856427'
   - '[LV] ️ ShatakVPN 261086'
   - '[SE] ️ ShatakVPN 265083'
   - '[SE] ️ ShatakVPN 954304'
@@ -15193,6 +15172,7 @@ proxy-groups:
   - '[RS] ️ ShatakVPN 931962'
   - '[KZ] ️ ShatakVPN 944855'
   - '[NL] ️ ShatakVPN 187496'
+  - '[DE] ️ ShatakVPN 130731'
   - '[FR] ️ ShatakVPN 392676'
   - '[EE] ️ ShatakVPN 377176'
   - '[FR] ️ ShatakVPN 740517'
@@ -15375,11 +15355,9 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 773723'
   - '[FR] ️ ShatakVPN 639859'
   - '[GB] ️ ShatakVPN 470856'
-  - '[DE] ️ ShatakVPN 415420'
   - '[CH] ️ ShatakVPN 478304'
   - '[FR] ️ ShatakVPN 489431'
   - '[GB] ️ ShatakVPN 678144'
-  - '[DE] ️ ShatakVPN 452012'
   - '[GB] ️ ShatakVPN 448353'
   - '[GB] ️ ShatakVPN 121537'
   - '[FR] ️ ShatakVPN 938191'
@@ -15410,9 +15388,11 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 515132'
   - '[DK] ️ ShatakVPN 448595'
   - '[SK] ️ ShatakVPN 968693'
+  - '[DE] ️ ShatakVPN 432551'
   - '[FI] ️ ShatakVPN 334126'
   - '[AT] ️ ShatakVPN 491785'
   - '[PL] ️ ShatakVPN 259163'
+  - '[GB] ️ ShatakVPN 637090'
   - '[NL] ️ ShatakVPN 137353'
   - '[SK] ️ ShatakVPN 138904'
   - '[DE] ️ ShatakVPN 844220'
@@ -15531,6 +15511,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 838654'
   - '[US] ️ ShatakVPN 521219'
   - '[US] ️ ShatakVPN 260356'
+  - '[US] ️ ShatakVPN 553063'
   - '[US] ️ ShatakVPN 260477'
   - '[US] ️ ShatakVPN 254949'
   - '[US] ️ ShatakVPN 894568'
@@ -15621,7 +15602,6 @@ proxy-groups:
   - '[IR] ️ ShatakVPN 987351'
   - '[US] ️ ShatakVPN 564843'
   - '[US] ️ ShatakVPN 403094'
-  - '[US] ️ ShatakVPN 750904'
   - '[US] ️ ShatakVPN 492145'
   - '[CA] ️ ShatakVPN 157098'
   - '[US] ️ ShatakVPN 671659'
@@ -15652,7 +15632,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 170745'
   - '[US] ️ ShatakVPN 837550'
   - '[CA] ️ ShatakVPN 315423'
-  - '[US] ️ ShatakVPN 138158'
   - '[US] ️ ShatakVPN 213569'
   - '[US] ️ ShatakVPN 276868'
   - '[US] ️ ShatakVPN 421308'
@@ -15766,6 +15745,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 229907'
   - '[US] ️ ShatakVPN 618851'
   - '[US] ️ ShatakVPN 180601'
+  - '[US] ️ ShatakVPN 487032'
   - '[US] ️ ShatakVPN 339992'
   - '[US] ️ ShatakVPN 190138'
   - '[US] ️ ShatakVPN 417012'
@@ -15778,6 +15758,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 667886'
   - '[US] ️ ShatakVPN 378441'
   - '[US] ️ ShatakVPN 654471'
+  - '[US] ️ ShatakVPN 429740'
   - '[US] ️ ShatakVPN 303623'
   - '[US] ️ ShatakVPN 761408'
   - '[US] ️ ShatakVPN 212787'
@@ -15832,7 +15813,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 619862'
   - '[US] ️ ShatakVPN 217349'
   - '[US] ️ ShatakVPN 377336'
-  - '[US] ️ ShatakVPN 830833'
   - '[US] ️ ShatakVPN 584839'
   - '[US] ️ ShatakVPN 940272'
   - '[US] ️ ShatakVPN 735891'
@@ -16011,7 +15991,6 @@ proxy-groups:
   - '[JP] ️ ShatakVPN 660924'
   - '[ZA] ️ ShatakVPN 305717'
   - '[ZA] ️ ShatakVPN 378214'
-  - '[BR] ️ ShatakVPN 314779'
   - '[ZA] ️ ShatakVPN 205622'
   - '[CL] ️ ShatakVPN 330768'
   - '[CL] ️ ShatakVPN 997040'
@@ -16041,6 +16020,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 131450'
   - '[GB] ️ ShatakVPN 150400'
   - '[GB] ️ ShatakVPN 680608'
+  - '[GB] ️ ShatakVPN 721255'
   - '[GB] ️ ShatakVPN 852451'
   - '[GB] ️ ShatakVPN 391234'
   - '[FR] ️ ShatakVPN 419914'
@@ -16106,13 +16086,13 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 143163'
   - '[FR] ️ ShatakVPN 863690'
   - '[US] ️ ShatakVPN 647581'
-  - '[US] ️ ShatakVPN 321822'
   - '[US] ️ ShatakVPN 978871'
   - '[US] ️ ShatakVPN 676039'
   - '[US] ️ ShatakVPN 175409'
   - '[US] ️ ShatakVPN 181399'
   - '[US] ️ ShatakVPN 596693'
   - '[US] ️ ShatakVPN 246191'
+  - '[US] ️ ShatakVPN 473351'
   - '[US] ️ ShatakVPN 226397'
   - '[US] ️ ShatakVPN 520506'
   - '[US] ️ ShatakVPN 149277'
@@ -16135,6 +16115,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 942521'
   - '[GB] ️ ShatakVPN 865231'
   - '[US] ️ ShatakVPN 142325'
+  - '[US] ️ ShatakVPN 718554'
   - '[CH] ️ ShatakVPN 429041'
   - '[US] ️ ShatakVPN 451679'
   - '[US] ️ ShatakVPN 366616'
@@ -16172,7 +16153,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 114479'
   - '[US] ️ ShatakVPN 522955'
   - '[US] ️ ShatakVPN 642278'
-  - '[US] ️ ShatakVPN 642636'
   - '[US] ️ ShatakVPN 973987'
   - '[US] ️ ShatakVPN 801382'
   - '[US] ️ ShatakVPN 956861'
@@ -16252,7 +16232,6 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 138931'
   - '[CH] ️ ShatakVPN 119915'
   - '[BR] ️ ShatakVPN 975397'
-  - '[RO] ️ ShatakVPN 856427'
   - '[LV] ️ ShatakVPN 261086'
   - '[SE] ️ ShatakVPN 265083'
   - '[SE] ️ ShatakVPN 954304'
@@ -16364,6 +16343,7 @@ proxy-groups:
   - '[RS] ️ ShatakVPN 931962'
   - '[KZ] ️ ShatakVPN 944855'
   - '[NL] ️ ShatakVPN 187496'
+  - '[DE] ️ ShatakVPN 130731'
   - '[FR] ️ ShatakVPN 392676'
   - '[EE] ️ ShatakVPN 377176'
   - '[FR] ️ ShatakVPN 740517'
@@ -16546,11 +16526,9 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 773723'
   - '[FR] ️ ShatakVPN 639859'
   - '[GB] ️ ShatakVPN 470856'
-  - '[DE] ️ ShatakVPN 415420'
   - '[CH] ️ ShatakVPN 478304'
   - '[FR] ️ ShatakVPN 489431'
   - '[GB] ️ ShatakVPN 678144'
-  - '[DE] ️ ShatakVPN 452012'
   - '[GB] ️ ShatakVPN 448353'
   - '[GB] ️ ShatakVPN 121537'
   - '[FR] ️ ShatakVPN 938191'
@@ -16581,9 +16559,11 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 515132'
   - '[DK] ️ ShatakVPN 448595'
   - '[SK] ️ ShatakVPN 968693'
+  - '[DE] ️ ShatakVPN 432551'
   - '[FI] ️ ShatakVPN 334126'
   - '[AT] ️ ShatakVPN 491785'
   - '[PL] ️ ShatakVPN 259163'
+  - '[GB] ️ ShatakVPN 637090'
   - '[NL] ️ ShatakVPN 137353'
   - '[SK] ️ ShatakVPN 138904'
   - '[DE] ️ ShatakVPN 844220'
@@ -16702,6 +16682,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 838654'
   - '[US] ️ ShatakVPN 521219'
   - '[US] ️ ShatakVPN 260356'
+  - '[US] ️ ShatakVPN 553063'
   - '[US] ️ ShatakVPN 260477'
   - '[US] ️ ShatakVPN 254949'
   - '[US] ️ ShatakVPN 894568'
@@ -16792,7 +16773,6 @@ proxy-groups:
   - '[IR] ️ ShatakVPN 987351'
   - '[US] ️ ShatakVPN 564843'
   - '[US] ️ ShatakVPN 403094'
-  - '[US] ️ ShatakVPN 750904'
   - '[US] ️ ShatakVPN 492145'
   - '[CA] ️ ShatakVPN 157098'
   - '[US] ️ ShatakVPN 671659'
@@ -16823,7 +16803,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 170745'
   - '[US] ️ ShatakVPN 837550'
   - '[CA] ️ ShatakVPN 315423'
-  - '[US] ️ ShatakVPN 138158'
   - '[US] ️ ShatakVPN 213569'
   - '[US] ️ ShatakVPN 276868'
   - '[US] ️ ShatakVPN 421308'
@@ -16937,6 +16916,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 229907'
   - '[US] ️ ShatakVPN 618851'
   - '[US] ️ ShatakVPN 180601'
+  - '[US] ️ ShatakVPN 487032'
   - '[US] ️ ShatakVPN 339992'
   - '[US] ️ ShatakVPN 190138'
   - '[US] ️ ShatakVPN 417012'
@@ -16949,6 +16929,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 667886'
   - '[US] ️ ShatakVPN 378441'
   - '[US] ️ ShatakVPN 654471'
+  - '[US] ️ ShatakVPN 429740'
   - '[US] ️ ShatakVPN 303623'
   - '[US] ️ ShatakVPN 761408'
   - '[US] ️ ShatakVPN 212787'
@@ -17003,7 +16984,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 619862'
   - '[US] ️ ShatakVPN 217349'
   - '[US] ️ ShatakVPN 377336'
-  - '[US] ️ ShatakVPN 830833'
   - '[US] ️ ShatakVPN 584839'
   - '[US] ️ ShatakVPN 940272'
   - '[US] ️ ShatakVPN 735891'
@@ -17182,7 +17162,6 @@ proxy-groups:
   - '[JP] ️ ShatakVPN 660924'
   - '[ZA] ️ ShatakVPN 305717'
   - '[ZA] ️ ShatakVPN 378214'
-  - '[BR] ️ ShatakVPN 314779'
   - '[ZA] ️ ShatakVPN 205622'
   - '[CL] ️ ShatakVPN 330768'
   - '[CL] ️ ShatakVPN 997040'
@@ -17212,6 +17191,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 131450'
   - '[GB] ️ ShatakVPN 150400'
   - '[GB] ️ ShatakVPN 680608'
+  - '[GB] ️ ShatakVPN 721255'
   - '[GB] ️ ShatakVPN 852451'
   - '[GB] ️ ShatakVPN 391234'
   - '[FR] ️ ShatakVPN 419914'
@@ -17277,13 +17257,13 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 143163'
   - '[FR] ️ ShatakVPN 863690'
   - '[US] ️ ShatakVPN 647581'
-  - '[US] ️ ShatakVPN 321822'
   - '[US] ️ ShatakVPN 978871'
   - '[US] ️ ShatakVPN 676039'
   - '[US] ️ ShatakVPN 175409'
   - '[US] ️ ShatakVPN 181399'
   - '[US] ️ ShatakVPN 596693'
   - '[US] ️ ShatakVPN 246191'
+  - '[US] ️ ShatakVPN 473351'
   - '[US] ️ ShatakVPN 226397'
   - '[US] ️ ShatakVPN 520506'
   - '[US] ️ ShatakVPN 149277'
@@ -17306,6 +17286,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 942521'
   - '[GB] ️ ShatakVPN 865231'
   - '[US] ️ ShatakVPN 142325'
+  - '[US] ️ ShatakVPN 718554'
   - '[CH] ️ ShatakVPN 429041'
   - '[US] ️ ShatakVPN 451679'
   - '[US] ️ ShatakVPN 366616'
@@ -17343,7 +17324,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 114479'
   - '[US] ️ ShatakVPN 522955'
   - '[US] ️ ShatakVPN 642278'
-  - '[US] ️ ShatakVPN 642636'
   - '[US] ️ ShatakVPN 973987'
   - '[US] ️ ShatakVPN 801382'
   - '[US] ️ ShatakVPN 956861'
@@ -17423,7 +17403,6 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 138931'
   - '[CH] ️ ShatakVPN 119915'
   - '[BR] ️ ShatakVPN 975397'
-  - '[RO] ️ ShatakVPN 856427'
   - '[LV] ️ ShatakVPN 261086'
   - '[SE] ️ ShatakVPN 265083'
   - '[SE] ️ ShatakVPN 954304'
@@ -17544,6 +17523,7 @@ proxy-groups:
   - '[RS] ️ ShatakVPN 931962'
   - '[KZ] ️ ShatakVPN 944855'
   - '[NL] ️ ShatakVPN 187496'
+  - '[DE] ️ ShatakVPN 130731'
   - '[FR] ️ ShatakVPN 392676'
   - '[EE] ️ ShatakVPN 377176'
   - '[FR] ️ ShatakVPN 740517'
@@ -17726,11 +17706,9 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 773723'
   - '[FR] ️ ShatakVPN 639859'
   - '[GB] ️ ShatakVPN 470856'
-  - '[DE] ️ ShatakVPN 415420'
   - '[CH] ️ ShatakVPN 478304'
   - '[FR] ️ ShatakVPN 489431'
   - '[GB] ️ ShatakVPN 678144'
-  - '[DE] ️ ShatakVPN 452012'
   - '[GB] ️ ShatakVPN 448353'
   - '[GB] ️ ShatakVPN 121537'
   - '[FR] ️ ShatakVPN 938191'
@@ -17761,9 +17739,11 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 515132'
   - '[DK] ️ ShatakVPN 448595'
   - '[SK] ️ ShatakVPN 968693'
+  - '[DE] ️ ShatakVPN 432551'
   - '[FI] ️ ShatakVPN 334126'
   - '[AT] ️ ShatakVPN 491785'
   - '[PL] ️ ShatakVPN 259163'
+  - '[GB] ️ ShatakVPN 637090'
   - '[NL] ️ ShatakVPN 137353'
   - '[SK] ️ ShatakVPN 138904'
   - '[DE] ️ ShatakVPN 844220'
@@ -17882,6 +17862,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 838654'
   - '[US] ️ ShatakVPN 521219'
   - '[US] ️ ShatakVPN 260356'
+  - '[US] ️ ShatakVPN 553063'
   - '[US] ️ ShatakVPN 260477'
   - '[US] ️ ShatakVPN 254949'
   - '[US] ️ ShatakVPN 894568'
@@ -17972,7 +17953,6 @@ proxy-groups:
   - '[IR] ️ ShatakVPN 987351'
   - '[US] ️ ShatakVPN 564843'
   - '[US] ️ ShatakVPN 403094'
-  - '[US] ️ ShatakVPN 750904'
   - '[US] ️ ShatakVPN 492145'
   - '[CA] ️ ShatakVPN 157098'
   - '[US] ️ ShatakVPN 671659'
@@ -18003,7 +17983,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 170745'
   - '[US] ️ ShatakVPN 837550'
   - '[CA] ️ ShatakVPN 315423'
-  - '[US] ️ ShatakVPN 138158'
   - '[US] ️ ShatakVPN 213569'
   - '[US] ️ ShatakVPN 276868'
   - '[US] ️ ShatakVPN 421308'
@@ -18117,6 +18096,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 229907'
   - '[US] ️ ShatakVPN 618851'
   - '[US] ️ ShatakVPN 180601'
+  - '[US] ️ ShatakVPN 487032'
   - '[US] ️ ShatakVPN 339992'
   - '[US] ️ ShatakVPN 190138'
   - '[US] ️ ShatakVPN 417012'
@@ -18129,6 +18109,7 @@ proxy-groups:
   - '[US] ️ ShatakVPN 667886'
   - '[US] ️ ShatakVPN 378441'
   - '[US] ️ ShatakVPN 654471'
+  - '[US] ️ ShatakVPN 429740'
   - '[US] ️ ShatakVPN 303623'
   - '[US] ️ ShatakVPN 761408'
   - '[US] ️ ShatakVPN 212787'
@@ -18183,7 +18164,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 619862'
   - '[US] ️ ShatakVPN 217349'
   - '[US] ️ ShatakVPN 377336'
-  - '[US] ️ ShatakVPN 830833'
   - '[US] ️ ShatakVPN 584839'
   - '[US] ️ ShatakVPN 940272'
   - '[US] ️ ShatakVPN 735891'
@@ -18362,7 +18342,6 @@ proxy-groups:
   - '[JP] ️ ShatakVPN 660924'
   - '[ZA] ️ ShatakVPN 305717'
   - '[ZA] ️ ShatakVPN 378214'
-  - '[BR] ️ ShatakVPN 314779'
   - '[ZA] ️ ShatakVPN 205622'
   - '[CL] ️ ShatakVPN 330768'
   - '[CL] ️ ShatakVPN 997040'
@@ -18392,6 +18371,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 131450'
   - '[GB] ️ ShatakVPN 150400'
   - '[GB] ️ ShatakVPN 680608'
+  - '[GB] ️ ShatakVPN 721255'
   - '[GB] ️ ShatakVPN 852451'
   - '[GB] ️ ShatakVPN 391234'
   - '[FR] ️ ShatakVPN 419914'
@@ -18457,13 +18437,13 @@ proxy-groups:
   - '[FR] ️ ShatakVPN 143163'
   - '[FR] ️ ShatakVPN 863690'
   - '[US] ️ ShatakVPN 647581'
-  - '[US] ️ ShatakVPN 321822'
   - '[US] ️ ShatakVPN 978871'
   - '[US] ️ ShatakVPN 676039'
   - '[US] ️ ShatakVPN 175409'
   - '[US] ️ ShatakVPN 181399'
   - '[US] ️ ShatakVPN 596693'
   - '[US] ️ ShatakVPN 246191'
+  - '[US] ️ ShatakVPN 473351'
   - '[US] ️ ShatakVPN 226397'
   - '[US] ️ ShatakVPN 520506'
   - '[US] ️ ShatakVPN 149277'
@@ -18486,6 +18466,7 @@ proxy-groups:
   - '[GB] ️ ShatakVPN 942521'
   - '[GB] ️ ShatakVPN 865231'
   - '[US] ️ ShatakVPN 142325'
+  - '[US] ️ ShatakVPN 718554'
   - '[CH] ️ ShatakVPN 429041'
   - '[US] ️ ShatakVPN 451679'
   - '[US] ️ ShatakVPN 366616'
@@ -18523,7 +18504,6 @@ proxy-groups:
   - '[US] ️ ShatakVPN 114479'
   - '[US] ️ ShatakVPN 522955'
   - '[US] ️ ShatakVPN 642278'
-  - '[US] ️ ShatakVPN 642636'
   - '[US] ️ ShatakVPN 973987'
   - '[US] ️ ShatakVPN 801382'
   - '[US] ️ ShatakVPN 956861'
@@ -18603,7 +18583,6 @@ proxy-groups:
   - '[IT] ️ ShatakVPN 138931'
   - '[CH] ️ ShatakVPN 119915'
   - '[BR] ️ ShatakVPN 975397'
-  - '[RO] ️ ShatakVPN 856427'
   - '[LV] ️ ShatakVPN 261086'
   - '[SE] ️ ShatakVPN 265083'
   - '[SE] ️ ShatakVPN 954304'

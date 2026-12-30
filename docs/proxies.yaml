@@ -910,12 +910,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[US] ️ ShatakVPN 346647'
-  server: "38.86.135.243"
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[US] ️ ShatakVPN 346714'
   server: "172.111.38.241"
   port: 19999
@@ -1260,12 +1254,6 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[US] ️ ShatakVPN 227143'
-  server: "162.251.61.232"
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[US] ️ ShatakVPN 668717'
   server: "216.152.155.73"
   port: 19999
@@ -1328,12 +1316,6 @@ proxies:
   alterId: 0
   cipher: auto
   tls: false
-- name: '[US] ️ ShatakVPN 170745'
-  server: "162.251.61.225"
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[US] ️ ShatakVPN 837550'
   server: "207.210.125.18"
   port: 19999
@@ -2930,6 +2912,12 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[FR] ️ ShatakVPN 714461'
   server: "91.134.35.7"
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[US] ️ ShatakVPN 590723'
+  server: "109.104.152.86"
   port: 19999
   type: ss
   cipher: aes-256-gcm
@@ -4901,19 +4889,6 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: '[DE] ️ ShatakVPN 481636'
-  server: "46.28.65.25"
-  port: 443
-  type: vless
-  tls: true
-  uuid: ec1195e3-3dba-455b-b289-87c54b105c73
-  servername: www.ubuntu.com
-  host: www.ubuntu.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: pp79bTIQXSXzBRV2xisOMCq_XABcnbcJHPve3sPdHww
-    short-id: bcc73a37f53824d1
-  client-fingerprint: random
 - name: '[GB] ️ ShatakVPN 167910'
   server: "87.82.61.125"
   port: 1270
@@ -5076,19 +5051,6 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: '[DE] ️ ShatakVPN 415420'
-  server: "49.13.138.183"
-  port: 443
-  type: vless
-  tls: true
-  uuid: 1e475b26-16d7-4436-85b2-de3c2da4f35e
-  servername: static.65.198.233.167.clients.your-server.de
-  alpn:
-  - h2
-  - http/1.1
-  host: static.65.198.233.167.clients.your-server.de
-  flow: xtls-rprx-vision
-  skip-cert-verify: false
 - name: '[GB] ️ ShatakVPN 678144'
   server: "87.82.61.98"
   port: 1270
@@ -5914,6 +5876,15 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
+- name: '[US] ️ ShatakVPN 523082'
+  server: "142.202.49.103"
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
 - name: '[US] ️ ShatakVPN 622298'
   server: "38.91.100.16"
   port: 1270
@@ -5943,6 +5914,15 @@ proxies:
   servername: xmfhlpy.com
 - name: '[US] ️ ShatakVPN 412113'
   server: "176.116.33.8"
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: '[US] ️ ShatakVPN 322964'
+  server: "38.91.101.177"
   port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -7469,19 +7449,6 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: '[US] ️ ShatakVPN 830833'
-  server: "62.146.230.40"
-  port: 443
-  type: vless
-  tls: true
-  uuid: e36f1245-150f-41bb-a3ec-01c662c98994
-  servername: www.ubuntu.com
-  host: www.ubuntu.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: XZVFWDs8_LVsmAsqRQxosqasifEKa7ckuc_7V6r9kkU
-    short-id: 3da6a1221cab7b2f
-  client-fingerprint: random
 - name: '[US] ️ ShatakVPN 584839'
   server: "185.116.172.6"
   port: 11371
@@ -7665,15 +7632,6 @@ proxies:
 - name: '[US] ️ ShatakVPN 334216'
   server: "45.43.206.33"
   port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-- name: '[US] ️ ShatakVPN 411568'
-  server: "45.43.206.53"
-  port: 1270
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -8175,15 +8133,6 @@ proxies:
   cipher: auto
   tls: true
   servername: xmfhlpy.com
-- name: '[US] ️ ShatakVPN 225706'
-  server: "47.251.25.74"
-  port: 443
-  type: vless
-  tls: true
-  uuid: 18805ff3-b420-45de-af18-93be14024ae8
-  servername: www.amazon.com
-  host: www.amazon.com
-  flow: xtls-rprx-vision
 - name: '[AE] ️ ShatakVPN 254953'
   server: "95.174.68.18"
   port: 443
@@ -8568,19 +8517,6 @@ proxies:
     public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
     short-id: 9de0781494911ff3
   client-fingerprint: random
-- name: '[TW] ️ ShatakVPN 940366'
-  server: "130.94.36.68"
-  port: 443
-  type: vless
-  tls: true
-  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
-  servername: www.ubuntu.com
-  host: www.ubuntu.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
-    short-id: 5d8f27f6f68c50ed
-  client-fingerprint: random
 - name: '[JP] ️ ShatakVPN 923104'
   server: "82.47.148.6"
   port: 11371
@@ -8767,19 +8703,6 @@ proxies:
   reality-opts:
     public-key: ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE
     short-id: d81829213f791f06
-  client-fingerprint: random
-- name: '[RO] ️ ShatakVPN 856427'
-  server: "46.28.67.55"
-  port: 443
-  type: vless
-  tls: true
-  uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
-  servername: www.cloudflare.com
-  host: www.cloudflare.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU
-    short-id: d06d78e974491b6e
   client-fingerprint: random
 - name: '[LV] ️ ShatakVPN 261086'
   server: "195.123.213.218"
